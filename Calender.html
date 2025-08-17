@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager - Calendar</title>
+    <link rel="stylesheet" href="Calender.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Task Manager</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Tasks.html">Tasks</a></li>
+            <li><a href="Calender.html" class="active">Calendar</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
+    </nav>
+    <div class="calendar-app">
+        <header class="cal-header">
+            <button id="prevBtn" aria-label="Previous month">&#10094;</button>
+            <h1 id="monthLabel">Month YYYY</h1>
+            <button id="nextBtn" aria-label="Next month">&#10095;</button>
+        </header>
+
+        <div class="cal-weekdays">
+            <div>Sat</div>
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            
+        </div>
+
+        <div id="calGrid" class="cal-grid"></div>
+    </div>
+
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Tasks</h2>
+                <button id="closeModal" aria-label="Close">&times;</button>
+            </div>
+            <div id="modalBody" class="modal-body"></div>
+        </div>
+        <div class="modal-backdrop"></div>
+    </div>
+
+    <script src="Calender.js" defer></script>
+</body>
+
+</html>

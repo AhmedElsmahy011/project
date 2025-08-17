@@ -1,0 +1,117 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background: url('images/MSR.jpg') center/cover fixed no-repeat;
+     color: white;
+ }
+
+ .navbar {
+     background: #2c3e50;
+     color: rgb(255, 255, 255);
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px 50px;
+ }
+
+ .navbar .logo {
+     font-size: 22px;
+     font-weight: bold;
+ }
+
+ .navbar ul {
+     display: flex;
+     list-style: none;
+ }
+
+ .navbar ul li {
+     margin-left: 25px;
+ }
+
+ .navbar ul li a {
+     text-decoration: none;
+     color: white;
+     font-weight: 500;
+     transition: 0.3s;
+ }
+
+ .navbar ul li a:hover,
+ .navbar ul li a.active {
+     color: #11da3c;
+ }
+
+ .about-container {
+     text-align: center;
+     padding: 40px 20px;
+ }
+
+ .about-container h1 {
+     font-size: 3.2rem;
+     margin-bottom: 10px;
+     color: rgb(192, 9, 9);
+ }
+
+
+ .tagline {
+     font-size: 1.9rem;
+     opacity: 0.9;
+     margin-bottom: 40px;
+     color: #11da3c;
+    font-weight: bold;
+ }
+
+ .about-content {
+     max-width: 1000px;
+     margin: 0 auto;
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+     gap: 20px;
+ }
+
+ .card {
+     background: rgba(255, 255, 255, 0.15);
+     backdrop-filter: blur(8px);
+     width:322px;
+     padding: 50px;
+     border-radius:20px;
+     transition: transform 0.3s;
+    color: rgb(20, 9, 55);
+    font-weight: bold;
+    font-size: 1.44rem;
+ }
+
+ .card:hover {
+     transform: translateY(-5px);
+ }
+
+ .card h2 {
+     margin-bottom: 10px;
+     color: rgb(255, 157, 0);
+ }
+
+ .card ul {
+     list-style: none;
+ }
+
+ .card ul li {
+     padding-left: 10px;
+     position: relative;
+ }
+
+ .card ul li::before {
+     content: "✔";
+     position: absolute;
+     left: -10px;
+     color: #088006;
+ }
+
+ footer {
+     background: rgba(44, 62, 80, 0.9);
+     text-align: center;
+     padding: 15px 10px;
+     margin-top: 30px;
+ }
